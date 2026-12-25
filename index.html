@@ -6,12 +6,12 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <link href="styles.css" rel="stylesheet"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%0A%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20x2%3D%271%27%20y1%3D%270%27%20y2%3D%271%27%3E%0A%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23111%27/%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23333%27/%3E%3C/linearGradient%3E%3C/defs%3E%0A%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27url%28%23g%29%27/%3E%0A%3Ctext%20x%3D%2732%27%20y%3D%2742%27%20font-size%3D%2734%27%20text-anchor%3D%27middle%27%20font-family%3D%27Arial%2C%20sans-serif%27%20fill%3D%27white%27%3EM%3C/text%3E%0A%3C/svg%3E"/>
-<title>Marcelo Salazar - Economist</title>
+<title>Marcelo Salazar Lucano | Finance</title>
 <style>html { scroll-behavior: smooth; }
 
 :root{
   --sidebar-w: clamp(190px, 22vw, 240px);
-  --container-w: clamp(760px, 74vw, 980px);
+  --container-w: clamp(0px, 74vw, 980px);
   --card-pad: clamp(16px, 2.2vw, 22px);
   --gap: clamp(10px, 1.6vw, 14px);
 }
@@ -93,6 +93,7 @@ html:not([data-theme="dark"]) .sidebar a:hover{
   .main{
     margin-left: 0;
   }
+  .container{ max-width: 100%; }
   .sidebar-toggle{
     display: inline-flex;
     position: fixed;
@@ -110,7 +111,7 @@ html:not([data-theme="dark"]) .sidebar a:hover{
 }
 
 /* Prevent fixed UI from covering headings when jumping */
-#about, #highlights, #experience, #education, #skills, #volunteering, #courses, #interests{
+#about, #highlights, #experience, #education, #skills, #volunteering, #courses, #interests, #projects, #references{
   scroll-margin-top: 90px;
 }
 
@@ -177,6 +178,8 @@ html:not([data-theme="dark"]) .sidebar a:hover{
   html{ scroll-behavior: auto; }
   *{ animation: none !important; transition: none !important; }
 }
+.card a { color: var(--accent-color); text-decoration: underline; text-underline-offset: 2px; }
+.card-list { padding-left: 1.15rem; }
 </style></head>
 <body>
 <button aria-label="Toggle navigation" class="sidebar-toggle" onclick="toggleSidebar()" type="button">☰</button><div class="theme-toggle" onclick="toggleTheme()">
@@ -187,106 +190,76 @@ html:not([data-theme="dark"]) .sidebar a:hover{
   <a href="#highlights">Highlights</a>
   <a href="#experience">Experience</a>
   <a href="#education">Education</a>
+  <a href="#projects">Academic Projects</a>
   <a href="#skills">Skills</a>
   <a href="#volunteering">Volunteering</a>
   <a href="#courses">Courses</a>
   <a href="#interests">Interests</a>
+  <a href="#references">References</a>
 </aside><main class="main"><div class="container">
 <header class="header fade-in" id="top">
 <div class="avatar"><img alt="Marcelo Salazar Lucano" src="avatar.jpg"/></div>
 <h1 class="name">Marcelo Salazar Lucano</h1>
-<p class="title">Economist</p>
+<p class="title">Finance Student | Financial Planning Intern</p>
 <p class="location">📍 Lima, Peru</p>
 <div class="contact-links">
-<a class="contact-link" href="mailto:marcelo.salazarl@pucp.edu.pe">
-            📧 marcelo.salazarl@pucp.edu.pe
+<a class="contact-link" href="mailto:mfsl1210@gmail.com">
+            📧 mfsl1210@gmail.com
           </a>
 <a class="contact-link" href="https://www.linkedin.com/in/marcelo-salazarl" target="_blank">
             💼 LinkedIn
           </a>
-<a class="contact-link" href="https://github.com/KeelanJon" target="_blank">
+<a class="contact-link" href="https://www.linkedin.com/in/marcelo-salazarl/details/certifications/" target="_blank" rel="noopener noreferrer">🎓 Certifications</a>
+<a class="contact-link" href="https://github.com/MarceloSalazarL" target="_blank">
             🐙 GitHub
           </a>
 <a class="contact-link" href="https://wa.me/51974521003">
             📱 +(51) 974 521 003
           </a>
-<a class="contact-link" href="CV__BASE.pdf" target="_blank">📄 Download CV (PDF)</a>
+<a class="contact-link" href="CV__BASE.pdf" target="_blank">📄 Download CV (PDF · V14)</a>
 <a class="contact-link" href="https://www.youtube.com/@hablandoentreratones/videos" target="_blank">▶️ YouTube</a></div>
 </header>
-<section class="section fade-in stagger-1 stagger-1" id="about">
+<section class="section fade-in" id="about">
 <h2 class="section-title">👋 About Me</h2>
-<div class="card">
-<p class="about-text">
-            Economics student (6th semester). I enjoy solving 
-            problems and creating data-based solutions. 
-            Interested in how macroeconomic shocks affect sector 
-            profitability. Experience in the corrugated packaging 
-            sector, focused on cash flow and profit impacts from 
-            global events. Learning Kaizen and Six Sigma, and 
-            following global trends through current data.
-          </p>
-</div>
+<div class="card"><p class="about-text">Finance student at PUCP (8th semester), with experience in financial planning and analysis, working capital management, financial reporting, and cost analysis in the paper, cardboard and tissue industry. Interested in company valuation, continuous improvement and data-driven solutions.</p></div>
 </section>
-<section class="section fade-in stagger-2" id="highlights">
-  <h2 class="section-title">✨ Highlights</h2>
-  <div class="card">
-    <ul class="card-list">
-      <li>Automated machine-level production planning from daily orders using an Excel workflow, reducing manual scheduling work.</li>
-      <li>Built productivity and efficiency KPI reporting in Power BI by importing operator-recorded data from planning lists.</li>
-      <li>Top 10% in PUCP Social Sciences Faculty, with a focus on how macroeconomic shocks affect sector profitability and firm cash flow.</li>
-    </ul>
-  </div>
+<section class="section fade-in" id="highlights">
+<h2 class="section-title">✨ Highlights</h2>
+<div class="card"><ul class="card-list"><li>Financial planning in the paper, cardboard and tissue industry: working capital, financing scenarios, covenants and securitization.</li><li>Cash-flow automation, bank consolidation and operational efficiency reporting.</li><li>Top 10% in PUCP Faculty of Social Sciences; McKinsey.org Forward graduate.</li></ul></div>
 </section>
-<section class="section fade-in stagger-3" id="experience">
-  <h2 class="section-title">💼 Experience</h2><div class="card">
-    <div class="card-header"><div><h3 class="card-title">Production Planning Analyst (Junior)</h3>
-    <p class="card-subtitle">Babilonia Corrugados — Lima, Peru</p></div>
-    </div><p class="card-meta">📅 Jun 2025 - Present</p><ul class="card-list">
-    <li>Automated machine-level production planning from the daily order list using an Excel workflow.</li>
-    <li>Built productivity and efficiency KPI reports using a Power BI template, updated by importing 
-      operator-recorded data from the planning lists.</li>
-    <li>Reduced manual scheduling work (order-by-order checkbox selection) by creating a structured 
-      and repeatable system.</li>
-    <li>Supported shop-floor planning with a focus on final finishing machines, improving coordination and workload visibility.</li></ul></div></section>
-<section class="section fade-in stagger-4" id="education"><h2 class="section-title">🎓 Education</h2><div class="card"><div class="card-header"><div><h3 class="card-title">Bachelor's in Economics (in progress)</h3><p class="card-subtitle">Pontificia Universidad Católica del Perú (PUCP) — Lima, Peru</p></div></div><p class="card-meta">📅 2023 - 2028</p><ul class="card-list"><li>Ranked in the top 10% of the Faculty of Social Sciences.</li><li>Cumulative GPA: 16.87/20.</li></ul></div></section>
-<section class="section fade-in stagger-5" id="skills"><h2 class="section-title">🛠️ Skills</h2>
-      <div class="skills-grid">
-      <div class="skill-item"><span class="skill-emoji">📊</span>Excel (Intermediate)</div>
-      <div class="skill-item"><span class="skill-emoji">📈</span>Power BI (Basic)</div>
-      <div class="skill-item"><span class="skill-emoji">🐍</span>Python (Basic)</div>
-      <div class="skill-item"><span class="skill-emoji">🗣️</span>Spanish (Native)</div>
-      <div class="skill-item"><span class="skill-emoji">🌍</span>English (Intermediate)</div>
-      <div class="skill-item"><span class="skill-emoji">🧾</span>LaTeX (Basic)</div>
-      <div class="skill-item"><span class="skill-emoji">🎥</span>YouTube (Hablando entre Ratones)</div>
-    </div></section>
+<section class="section fade-in" id="experience">
+<h2 class="section-title">💼 Experience</h2>
+<div class="card"><div class="card-header"><div><h3 class="card-title">Financial Planning Intern</h3><p class="card-subtitle"><a href="https://www.linkedin.com/company/papelera-nacional-panasa" target="_blank" rel="noopener noreferrer">Papelera Nacional S.A. (PANASA)</a> — Lima, Peru</p></div></div><p class="card-meta">📅 Oct 2026 – Present</p><ul class="card-list"><li>Analyzed working capital and compared financing alternatives for liquidity management.</li><li>Modeled cash-flow scenarios in Excel and assessed the impact of different financing conditions.</li><li>Supported analysis of financial covenants and securitization alternatives.</li></ul></div><div class="card"><div class="card-header"><div><h3 class="card-title">Statistics Assistant</h3><p class="card-subtitle"><a href="https://babiloniacorrugados.com/" target="_blank" rel="noopener noreferrer">Babilonia Corrugados</a> — Lima, Peru</p></div></div><p class="card-meta">📅 Dec 2025 – Oct 2026</p><ul class="card-list"><li>Supported daily cash-flow automation and bank consolidation.</li><li>Prepared productivity, cost and efficiency reports to monitor plant operations.</li><li>Automated collection, consolidation and analysis of operational data for continuous improvement.</li></ul></div>
+</section>
+<section class="section fade-in" id="education">
+<h2 class="section-title">🎓 Education</h2>
+<div class="card"><div class="card-header"><div><h3 class="card-title">Bachelor's in Finance (in progress)</h3><p class="card-subtitle"><a href="https://www.pucp.edu.pe/" target="_blank" rel="noopener noreferrer">Pontificia Universidad Católica del Perú (PUCP)</a> — Lima, Peru</p></div></div><p class="card-meta">📅 2023 – 2028</p><ul class="card-list"><li>8th semester.</li><li>Ranked in the top 10% of the Faculty of Social Sciences.</li><li>Weighted average: 16.21/20 (as of September 2026).</li></ul></div>
+</section>
+<section class="section fade-in" id="projects">
+<h2 class="section-title">📊 Academic Projects</h2>
+<div class="card"><div class="card-header"><div><h3 class="card-title">Mercado Libre (MELI) Valuation</h3><p class="card-subtitle">Academic team project</p></div></div><p class="card-meta">📅 2026</p><p class="card-description">Developed a discounted cash flow (DCF) model and sensitivity analysis for changes in costs and provisions.</p></div>
+</section>
+<section class="section fade-in" id="skills">
+<h2 class="section-title">🛠️ Skills</h2>
+<div class="skills-grid"><div class="skill-item"><span class="skill-emoji">📊</span>Excel (Advanced)</div><div class="skill-item"><span class="skill-emoji">🔄</span>Power Query</div><div class="skill-item"><span class="skill-emoji">📈</span>Power BI (Basic)</div><div class="skill-item"><span class="skill-emoji">🗃️</span>SQL (Basic)</div><div class="skill-item"><span class="skill-emoji">💼</span>SAP FI (Basic)</div><div class="skill-item"><span class="skill-emoji">🐍</span>Python</div><div class="skill-item"><span class="skill-emoji">📉</span>Stata</div><div class="skill-item"><span class="skill-emoji">🧾</span>LaTeX</div><div class="skill-item"><span class="skill-emoji">🐙</span>Git / GitHub</div><div class="skill-item"><span class="skill-emoji">🤖</span>Claude Code</div><div class="skill-item"><span class="skill-emoji">🤖</span>OpenAI Codex</div><div class="skill-item"><span class="skill-emoji">🗣️</span>Spanish (Native)</div><div class="skill-item"><span class="skill-emoji">🌍</span>English (Intermediate, PUCP)</div></div>
+</section>
 <section class="section fade-in" id="volunteering">
-    <h2 class="section-title">🤝 Volunteering</h2><div class="card">
-      <div class="card-header"><div><h3 class="card-title">Podcast Team Member</h3>
-      <p class="card-subtitle">Shark Co (PUCP)</p></div>
-      </div><p class="card-meta">📅 Mar 2025 - May 2025</p>
-      <p class="card-description">I helped organize and produce 
-        the first episode, offering financial tips for university 
-        students in a clear, easy-to-understand format.</p></div>
-      <div class="card"><div class="card-header"><div>
-      <h3 class="card-title">Volunteer — PUCP Forests Project</h3>
-      <p class="card-subtitle">Instituto de la Naturaleza, Tierra y Energía (INTE-PUCP)</p>
-      </div></div><p class="card-meta">📅 Dec 2023 - Jul 2024</p>
-      <p class="card-description">Organized and carried out tree surveys
-         around the university campus.</p></div>
-      </section>
-<section class="section fade-in" id="courses">
-        <h2 class="section-title">📚 Complementary Education</h2>
-        <div class="card"><div class="card-header"><div>
-          <h3 class="card-title">Python Workshop for Economists</h3>
-          <p class="card-subtitle">Q-Lab PUCP</p></div></div>
-          <p class="card-meta">📅 Mar 2025</p>
-          <p class="card-description">Practical introduction to Python applied to economic analysis.</p></div><div class="card"><div class="card-header"><div><h3 class="card-title">R Programming Workshop</h3><p class="card-subtitle">Q-Lab PUCP</p></div></div><p class="card-meta">📅 Mar 2025</p><p class="card-description">Fundamentals of R programming for data analysis.</p></div></section>
-<section class="section fade-in" id="interests">
-  <h2 class="section-title">🔎 Research Interests</h2>
-  <div class="card">
-    <p class="card-description">Macroeconomics • Fiscal policy • Public policy • Six Sigma • Sector indicators (corrugated packaging)</p>
-  </div>
+<h2 class="section-title">🤝 Volunteering & Activities</h2>
+<div class="card"><div class="card-header"><div><h3 class="card-title">Podcast Team Member</h3><p class="card-subtitle">Shark Co (PUCP)</p></div></div><p class="card-meta">📅 Apr – Jul 2025</p><p class="card-description">Helped create financial content for university students.</p></div><div class="card"><div class="card-header"><div><h3 class="card-title">Volunteer — PUCP Forests Project</h3><p class="card-subtitle">Instituto de la Naturaleza, Tierra y Energía (INTE-PUCP)</p></div></div><p class="card-meta">📅 Dec 2023 – Jul 2024</p><p class="card-description">Organized and carried out tree surveys on campus.</p></div><div class="card"><div class="card-header"><div><h3 class="card-title"><a href="https://www.youtube.com/@hablandoentreratones" target="_blank" rel="noopener noreferrer">Hablando entre Ratones</a></h3><p class="card-subtitle">Academic content creation</p></div></div><p class="card-description">Creation of educational content.</p></div>
 </section>
+<section class="section fade-in" id="courses">
+<h2 class="section-title">📚 Complementary Education</h2>
+<div class="card"><div class="card-header"><div><h3 class="card-title">Business Lab (B-Lab), PUCP</h3><p class="card-subtitle">Scholarship awarded for 2027</p></div></div><p class="card-meta">📅 Dec 2026 – Present</p><p class="card-description">Behavioral Analytics, Data Analysis, Credit Scoring and AI with Generative Models.</p></div><div class="card"><div class="card-header"><div><h3 class="card-title"><a href="https://www.credly.com/badges/c113e26e-8144-4282-9b45-71b25a865efb" target="_blank" rel="noopener noreferrer">McKinsey.org Forward</a></h3><p class="card-subtitle">McKinsey.org</p></div></div><p class="card-meta">📅 Sep – Dec 2026</p><p class="card-description">Completed program: structured problem-solving, communication and adaptability.</p></div><div class="card"><div class="card-header"><div><h3 class="card-title">Summer School Fin-LAB</h3><p class="card-subtitle">PUCP — Full scholarship</p></div></div><p class="card-meta">📅 Jan – Mar 2026</p><p class="card-description"><a href="https://www.linkedin.com/in/marcelo-salazarl/overlay/Certifications/1556543646/treasury/?profileId=ACoAAEAds9oBw0NgiGF80BRenrp-E3IBfAUFQ6I" target="_blank" rel="noopener noreferrer">Python</a>, <a href="https://www.linkedin.com/in/marcelo-salazarl/overlay/Certifications/1556776853/treasury/?profileId=ACoAAEAds9oBw0NgiGF80BRenrp-E3IBfAUFQ6I" target="_blank" rel="noopener noreferrer">Asset Pricing</a>, <a href="https://www.linkedin.com/in/marcelo-salazarl/overlay/Certifications/1556668027/treasury/?profileId=ACoAAEAds9oBw0NgiGF80BRenrp-E3IBfAUFQ6I" target="_blank" rel="noopener noreferrer">Machine Learning</a>, <a href="https://www.linkedin.com/in/marcelo-salazarl/overlay/Certifications/1556866433/treasury/?profileId=ACoAAEAds9oBw0NgiGF80BRenrp-E3IBfAUFQ6I" target="_blank" rel="noopener noreferrer">Deep Learning</a>, <a href="https://www.linkedin.com/in/marcelo-salazarl/overlay/Certifications/1557381658/treasury/?profileId=ACoAAEAds9oBw0NgiGF80BRenrp-E3IBfAUFQ6I" target="_blank" rel="noopener noreferrer">NLP applied to finance</a></p></div><div class="card"><div class="card-header"><div><h3 class="card-title">Python Workshop for Economists</h3><p class="card-subtitle">Q-Lab PUCP</p></div></div><p class="card-meta">📅 Mar 2025</p><p class="card-description">Practical introduction to Python applied to economic analysis.</p></div><div class="card"><div class="card-header"><div><h3 class="card-title"><a href="https://www.linkedin.com/in/marcelo-salazarl/overlay/Certifications/1556409343/treasury/?profileId=ACoAAEAds9oBw0NgiGF80BRenrp-E3IBfAUFQ6I" target="_blank" rel="noopener noreferrer">R Programming Workshop for Social Sciences</a></h3><p class="card-subtitle">Q-Lab PUCP</p></div></div><p class="card-meta">📅 Aug 2025</p><p class="card-description">Introductory R workshop for social sciences.</p></div>
+</section>
+<section class="section fade-in" id="interests">
+<h2 class="section-title">🔎 Research Interests</h2>
+<div class="card"><p class="card-description">Corporate finance • Valuation • Macroeconomics • Public policy • Operational efficiency</p></div>
+</section>
+<section class="section fade-in" id="references">
+<h2 class="section-title">👥 References</h2>
+<div class="card"><ul class="card-list"><li><a href="https://www.linkedin.com/in/mario-melzi-cfa/" target="_blank" rel="noopener noreferrer">Mario Melzi Núñez del Arco</a> — Financial Analysis Professor</li><li><a href="https://www.linkedin.com/in/echavezremigio/" target="_blank" rel="noopener noreferrer">Edgar Chavez Remigio</a> — General Manager, Babilonia Corrugados</li><li><a href="https://www.linkedin.com/in/dhgutierrezc" target="_blank" rel="noopener noreferrer">David Hugo Gutiérrez Cueva</a> — Head of Financial Planning, PANASA</li></ul></div>
+</section>
+<footer class="card-meta" style="text-align:center">CV Version 14 · 25 December 2026</footer>
 </div></main></div>
 <script>// Theme toggle functionality
       function toggleTheme() {
